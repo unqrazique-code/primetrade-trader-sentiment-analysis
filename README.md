@@ -29,8 +29,6 @@ Place both files as `sentiment.csv` and `trades.csv` in the same folder as the n
 
 ## Project Structure
 ├── trader_sentiment_analysis.ipynb
-├── sentiment.csv
-├── trades.csv
 ├── README.md
 └── charts/
 ├── B1_performance_by_sentiment.png
